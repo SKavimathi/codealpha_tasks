@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Professional Image Gallery</title>
+<link rel="stylesheet" href="gal.css">
+</head>
+<body>
+
+<h1>Gallery</h1>
+
+<!-- FILTER BUTTONS -->
+<div class="filters">
+  <button data-filter="all" class="active">All</button>
+  <button data-filter="nature">Nature</button>
+  <button data-filter="city">City</button>
+  <button data-filter="animals">Animals</button>
+</div>
+
+<!-- GALLERY -->
+<div class="gallery">
+  <!-- Nature -->
+  <div class="gallery-item" data-category="nature" data-title="Mountain View">
+    <img src="https://picsum.photos/id/1015/400/300" alt="Nature">
+    <div class="caption">Mountain View</div>
+  </div>
+  <div class="gallery-item" data-category="nature" data-title="Forest Trail">
+    <img src="https://picsum.photos/id/1011/400/300" alt="Nature">
+    <div class="caption">Forest Trail</div>
+  </div>
+  <div class="gallery-item" data-category="nature" data-title="Sunset Lake">
+    <img src="https://picsum.photos/id/1016/400/300" alt="Nature">
+    <div class="caption">Sunset Lake</div>
+  </div>
+
+  <!-- City -->
+  <div class="gallery-item" data-category="city" >
+    <img src="https://picsum.photos/id/1012/400/300" alt="City">
+    <div class="caption">City Skyline</div>
+  </div>
+  <div class="gallery-item" data-category="city" data-title="Urban Streets">
+    <img src="https://picsum.photos/id/1031/400/300" alt="City">
+    <div class="caption">Urban Streets</div>
+  </div>
+  <div class="gallery-item" data-category="city" data-title="Modern Architecture">
+    <img src="https://picsum.photos/id/1043/400/300" alt="City">
+    <div class="caption">Modern Architecture</div>
+  </div>
+
+  <!-- Animals -->
+  <div class="gallery-item" data-category="animals" data-title="Elephant">
+    <img src="https://picsum.photos/id/1025/400/300" alt="Animals">
+    <div class="caption">Elephant</div>
+  </div>
+  <div class="gallery-item" data-category="animals" data-title="Cat">
+    <img src="https://picsum.photos/id/1024/400/300" alt="Animals">
+    <div class="caption">Cat</div>
+  </div>
+  <div class="gallery-item" data-category="animals" data-title="Bird">
+    <img src="https://picsum.photos/id/1020/400/300" alt="Animals">
+    <div class="caption">Bird</div>
+  </div>
+</div>
+
+<!-- LIGHTBOX -->
+<div class="lightbox">
+  <span class="close">&times;</span>
+  <button class="prev">&#10094;</button>
+  <img class="lightbox-img">
+  <div class="lightbox-caption"></div>
+  <button class="next">&#10095;</button>
+</div>
+
+<script src="gal.js"></script>
+</body>
+</html>
